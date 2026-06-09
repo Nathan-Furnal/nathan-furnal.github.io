@@ -15,13 +15,13 @@ repos:
     priority: 0
 
 - repo: https://github.com/rhysd/actionlint
-  rev: v1.7.11
+  rev: v1.7.12
   hooks:
   - id: actionlint
     priority: 0
 
 - repo: https://github.com/errata-ai/vale
-  rev: v3.13.1
+  rev: v3.14.2
   hooks:
   - id: vale
     priority: 0
@@ -43,7 +43,7 @@ repos:
     types: [markdown,rst,text]
 
 - repo: https://github.com/rvben/rumdl-pre-commit
-  rev: v0.1.21
+  rev: v0.2.10
   hooks:
   - id: rumdl      # Lint only
     priority: 1
@@ -51,7 +51,7 @@ repos:
     priority: 0
 
 - repo: https://github.com/crate-ci/typos
-  rev: v1.43.4
+  rev: v1.47.2
   hooks:
     - id: typos
       priority: 0
