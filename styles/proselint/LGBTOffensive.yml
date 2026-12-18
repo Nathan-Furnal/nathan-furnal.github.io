@@ -1,5 +1,6 @@
 extends: existence
 message: "'%s' is offensive. Remove it or consider the context."
+level: error
 ignorecase: true
 tokens:
   - fag

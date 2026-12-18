@@ -1,5 +1,5 @@
 extends: existence
-message: "It's standard to put a space before '%s'"
+message: "Put a space between the number and the AM/PM marker in '%s'."
 ignorecase: true
 level: error
 nonword: true

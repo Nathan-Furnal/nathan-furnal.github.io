@@ -1,5 +1,6 @@
 extends: substitution
 message: Consider using '%s' instead of '%s'.
+level: error
 ignorecase: true
 action:
   name: replace
@@ -29,11 +30,11 @@ swap:
   (?:bunch|group|pack|herd) of hippopotami:  bloat of hippopotami
   (?:bunch|group|pack|herd) of horses:       drove of horses
   (?:bunch|group|pack|herd) of jellyfish:    fluther of jellyfish
-  (?:bunch|group|pack|herd) of kangeroos:    mob of kangeroos
+  (?:bunch|group|pack|herd) of kangaroos:    mob of kangaroos
   (?:bunch|group|pack|herd) of monkeys:      troop of monkeys
   (?:bunch|group|pack|herd) of oxen:         yoke of oxen
   (?:bunch|group|pack|herd) of rhinoceros:   crash of rhinoceros
   (?:bunch|group|pack|herd) of wild boar:    sounder of wild boar
   (?:bunch|group|pack|herd) of wild pigs:    drift of wild pigs
-  (?:bunch|group|pack|herd) of zebras:       zeal of wild pigs
+  (?:bunch|group|pack|herd) of zebras:       zeal of zebras
   (?:bunch|group|pack|school) of trout:      hover of trout

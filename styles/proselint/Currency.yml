@@ -1,5 +1,6 @@
 extends: existence
 message: "Incorrect use of symbols in '%s'."
+level: error
 ignorecase: true
 raw:
   - \$[\d]* ?(?:dollars|usd|us dollars)

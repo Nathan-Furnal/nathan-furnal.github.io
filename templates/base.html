@@ -6,9 +6,9 @@
 
       <!-- Title handling -->
     <title>
-      {%- if page.title -%}
+      {%- if page is defined and page.title -%}
             {{ page.title }} | {{ config.title }}
-        {%- elif section.title -%}
+        {%- elif section is defined and section.title -%}
             {{ section.title }} | {{ config.title }}
         {%- else -%}
             {{ config.title }}
@@ -16,9 +16,9 @@
     </title>
     <!-- Meta description -->
     <meta name="description" content="
-        {%- if page.description -%}
+        {%- if page is defined and page.description -%}
             {{ page.description }}
-        {%- elif section.description -%}
+        {%- elif section is defined and section.description -%}
             {{ section.description }}
         {%- else -%}
             {{ config.description }}

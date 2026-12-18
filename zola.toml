@@ -22,6 +22,7 @@ taxonomies = [
 [markdown]
 highlighting.light_theme = "github-light"
 highlighting.dark_theme = "github-dark"
+highlighting.error_on_missing_language = true
 
 # Whether external links are to be opened in a new tab
 # If this is true, a `rel="noopener"` will always automatically be added for security reasons

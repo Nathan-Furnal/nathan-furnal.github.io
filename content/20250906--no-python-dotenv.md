@@ -44,7 +44,8 @@ started and use
 [`__file__`](https://docs.python.org/3/reference/datamodel.html#module.__file__)
 which, following the docs:
 
-> indicates the pathname of the file from which the module was loaded (if loaded from a file)
+> indicates the pathname of the file from which the module was loaded (if loaded from a
+> file)
 
 We'll also read from the environment file and split the values on the equal
 character.

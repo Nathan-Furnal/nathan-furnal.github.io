@@ -1,5 +1,6 @@
 extends: substitution
 message: Did you mean '%s'?
+level: error
 ignorecase: false
 action:
   name: replace

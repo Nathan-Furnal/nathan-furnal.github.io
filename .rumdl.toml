@@ -1,5 +1,5 @@
 [global]
-exclude = ["node_modules", "vendor", ".git", "content/about.md"]
+exclude = ["node_modules", "vendor", ".git", "content/about.md", "styles"]
 line_length = 89
 disable = ["MD041"]
 
